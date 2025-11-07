@@ -1,0 +1,26 @@
+.banner {
+    height: 90vh;
+    width: 100%;
+    /* background: linear-gradient(to right, #0099f7, #f11712); */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url(https://tse2.mm.bing.net/th/id/OIP.pQO5WlpMNJeWNvhbMuieFAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: teal;
+    
+  }
+  
+  .banner h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 4px rgba(41, 233, 181, 0.5);
+  }
+  
+  .banner p {
+    font-size: 1.5rem;
+  }
+  

@@ -1,0 +1,35 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #111;
+    color: white;
+    /* width: 100%; */
+    overflow: hidden;
+    height: 10vh;
+    background-color: whitesmoke;
+    /* position: fixed; */
+    /* top: auto; */
+  }
+  
+  .logo{
+color: teal;
+font-size: 1.5rem;
+
+  }
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    color: teal;
+  }
+  .nav-links:hover{
+    transform: scale(1.1);
+  }
+  .nav-links li {
+    cursor: pointer;
+  }
+  
